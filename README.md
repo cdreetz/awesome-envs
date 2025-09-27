@@ -1,9 +1,9 @@
 ## Links
 
-Shout out Wills prev coworker for this code example [DeepSeekRL-Extended](https://github.com/brendanhogan/DeepSeekRL-Extended)
-My from scratch example of GSPO, although barely can credit me since was few line changes of a GRPO from scratch example [GSPO From Scratch](https://github.com/cdreetz/gspo-from-scratch)
-For nice, single file implementation of GRPO [GRPO From Scratch](https://github.com/mingyin0312/RLFromScratch)
-Blog post of GRPO and its variations [Group Policy Optimization: GRPO, DrGRPO, GSPO](https://www.creetz.com/grpo.html)
+- Shout out Wills prev coworker for this code example [DeepSeekRL-Extended](https://github.com/brendanhogan/DeepSeekRL-Extended)
+- My from scratch example of GSPO, although barely can credit me since was few line changes of a - GRPO from scratch example [GSPO From Scratch](https://github.com/cdreetz/gspo-from-scratch)
+- For nice, single file implementation of GRPO [GRPO From Scratch](https://github.com/mingyin0312/RLFromScratch)
+- Blog post of GRPO and its variations [Group Policy Optimization: GRPO, DrGRPO, GSPO](https://www.creetz.com/grpo.html)
 
 ## Early Premise
 
